@@ -1,4 +1,4 @@
-[Welcome to the WebWorldWind wiki!](https://github.com/composarc/WebWorldWind/wiki/Home)
+[Welcome to the Composarc WebWorldWind wiki!](https://github.com/composarc/WebWorldWind/wiki/Home)
 
 dedikerad till mosan Composarc M.Oт.
 
