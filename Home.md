@@ -8,12 +8,19 @@ grundproject på https://github.com/aibolem/WebWorldWind/wiki
 
 https://composarc.github.io/WebWorldWind/examples/index.html
 
+![image](https://github.com/user-attachments/assets/e3ad1764-a0b0-400d-b73d-60b833c3ad97)
+
+
 ![image](https://github.com/user-attachments/assets/79603d18-bafc-4df1-b008-efc821a7778f)
 ![image](https://github.com/user-attachments/assets/ae79850f-f0a5-45de-b23d-85c88bdc1943)
 
-bareliefed ISOCAUNUC or Nuclides Isometric TAble on Caucasian bærg by Aibolem bARionleg Composarc ibannatoprad.
+# bareliefed ISOCAUNUC or Nuclides Isometric TAble on Caucasian bærg by Aibolem bARionleg Composarc ibannatoprad.
 
 dedicated zum meines mutter Meri & Leo fader!
+
+## [Semitransparent bareliefed d3e maps avalible at Aibolem](https://github.com/aibolem/WebWorldWind/wiki)
+
+https://github.com/aibolem/WebWorldWind/wiki
 
 20250429 17:18
 
