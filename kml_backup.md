@@ -1,5 +1,9 @@
 [KML References](https://developers.google.com/kml/documentation/kmlreference#gxaltitudeoffset)
 
+𝄃𝄃𝄂𝄂𝄀𝄁𝄃𝄂𝄂𝄃 ၊𝄃 📶
+
+﹢ ⁺ﮩ٨ـ
+
 https://developers.google.com/kml/documentation/kmlreference#gxaltitudeoffset
 
 # [Keyhole MARKuP Languages](https://barionleg.github.io/caifItaly/#m=18/41.90226/12.45543&l=O)
