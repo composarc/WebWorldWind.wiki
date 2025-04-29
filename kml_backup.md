@@ -1,5 +1,7 @@
 20250429 13:30
 
+https://composarc.github.io/WebWorldWind/examples/kml4.html
+
 ![image](https://github.com/user-attachments/assets/e6a0af38-576d-43d8-a976-e5b313441512)
 
 
@@ -71,6 +73,8 @@ ___
 
 
 20250429 12:37
+
+https://composarc.github.io/WebWorldWind/examples/kml5.html
 
 ![image](https://github.com/user-attachments/assets/c26a8b58-07dd-4a00-9967-76123e4a5528)
 
@@ -181,5 +185,12 @@ ___
 </kml>
 
 ```
+
+___
+___
+
+20250429 13:35
+
+https://composarc.github.io/WebWorldWind/examples/kml6.html
 
 
