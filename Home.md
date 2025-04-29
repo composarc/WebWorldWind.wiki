@@ -18,7 +18,7 @@ https://composarc.github.io/WebWorldWind/examples/index.html
 
 dedicated zum meines mutter Meri & Leo fader!
 
-## [Semitransparent bareliefed d3e maps avalible at Aibolem](https://github.com/aibolem/WebWorldWind/wiki)
+## [Semitransparent bareliefed d3e layout on maps avalible at Aibolem](https://github.com/aibolem/WebWorldWind/wiki)
 
 https://github.com/aibolem/WebWorldWind/wiki
 
