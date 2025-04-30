@@ -14,3 +14,5 @@ https://barionleg.github.io/caifItaly/#m=6/41.36856/42.67090&l=E
 
 ![image](https://github.com/user-attachments/assets/1aa2f9c5-cea9-48b5-a344-846985d59315)
 
+
+![image](https://github.com/user-attachments/assets/0adeda77-a628-4201-b394-6f4acbdfa0a3)
