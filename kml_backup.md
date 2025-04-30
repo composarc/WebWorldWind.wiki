@@ -16,8 +16,15 @@ ___
 
 Situation du [Circus Vaticanus](https://fr.wikipedia.org/wiki/Cirque_de_Caligula_et_de_N%C3%A9ron), par rapport à la basilique constantinienne et la basilique actuelle.
 
+It looks like huge USB Key entered to Byggeost KEYHOLE
+
 ![image](https://github.com/user-attachments/assets/3d5aa19d-1c1a-4be3-a611-141cd828ef70)
 
+Elever visar till den Mästaren byggplan av det Grrandiosa Bygglöv. På schemman, vilken håller elev, syns Koloner: Monumentaliserad BRAILLE KOd FRAgmenter ... andra förmodlygen Vatten och GAS MÄSTARER håller i handen vatten / gas VentilNyckeln, på vilket var monument av det BioNyckeln, typ DNA, eller BioStröllningsNyckeln ...
+
+![image](https://github.com/user-attachments/assets/25ad26eb-bded-4ad7-a793-2c230ef69573)
+
+Jules II ordonnant les travaux du [Vatican](https://fr.wikipedia.org/wiki/Palais_du_Vatican) et de Saint Pierre à [Bramante](https://fr.wikipedia.org/wiki/Bramante), [Michel Ange](https://fr.wikipedia.org/wiki/Michel-Ange) et [Raphaël](https://fr.wikipedia.org/wiki/Rapha%C3%ABl_(peintre)), [Horace Vernet](https://fr.wikipedia.org/wiki/Horace_Vernet), 1827, [musée du Louvre](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre)[[13]](https://fr.wikipedia.org/wiki/Basilique_Saint-Pierre#cite_note-13).
 
 20250429 13:30
 
