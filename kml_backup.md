@@ -16,7 +16,7 @@ ___
 
 Situation du [Circus Vaticanus](https://fr.wikipedia.org/wiki/Cirque_de_Caligula_et_de_N%C3%A9ron), par rapport à la basilique constantinienne et la basilique actuelle.
 
-It looks like huge USB Key entered to Byggeost KEYHOLE
+It looks like huge USB Key entered to Byggeost KEYHOLE (bild övan; själva usbnyckeln bild på nedre bild)
 
 ![image](https://github.com/user-attachments/assets/3d5aa19d-1c1a-4be3-a611-141cd828ef70)
 
