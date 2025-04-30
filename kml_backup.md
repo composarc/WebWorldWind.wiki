@@ -22,7 +22,15 @@ It looks like huge USB Key entered to Byggeost KEYHOLE (bild övan; själva usbn
 
 Elever visar till den Mästaren byggplan av det Grrandiosa Bygglöv. På schemman, vilken håller elev, syns Koloner: Monumentaliserad BRAILLE KOd FRAgmenter ... andra förmodlygen Vatten och GAS MÄSTARER håller i handen vatten / gas VentilNyckeln, på vilket var monument av det BioNyckeln, typ DNA, eller BioStröllningsNyckeln ...
 
+
+
 ![image](https://github.com/user-attachments/assets/25ad26eb-bded-4ad7-a793-2c230ef69573)
+
+förmodligen äldre Leo d'Vinçi (i alla fall ansikt på tavlan ganska lik till hans ansiktet). Apprå på det hela Vettenskapliga Byggnaden "Peters Station" är täckt typ med hundratals display, ett av de övan Rafael och Leo ... om det jag har hittad allt fler länkar även i NORd (LAPPLANd), i ROM, Italien, Paris, Frankriket; och självklart allt fler tavlor och byggnader av det storstes ARTELLER. [mer på fb.me/²ОтАИ](https://www.facebook.com/photo/?fbid=723838179877044) 
+
+tyvärr enad språk av de vettenskapliga dialekter användt, när jag skrev det Artikeln, men de som kan hoppas att förstår, annars "do not hesitate och fråga mig" ... senaste decineer av mit korta liv, jag användt för att lösa uPp kodet mina rötter lämnat till mig i form av musik, byggnader och allt fler, men vid senaste året jag uPpfan att jag levt längre än någon mänliga representatör i mitt genetiskt direktion, vilket mötter äver sjöman och läckaren JASON (sjätte generation från mig), vilket kom me BARdOS SKLJAROS till sitt mormorsland "deduleti"  i KOLKHidA från Italien eller förmodligen dåvarande bitalY, nu НЕВ ЗеЛЛАИd (NEW ZELLANd, eller som jag kallar mysigt Hev MusellANd). Tack! 
+
+bökstaver О & т, zammer От bli ett heracklogliff "nyckeln", lånad hos Physic Chemie, eller Mendeleev Lomonosov enad Pycckuü = Русский ... 
 
 Jules II ordonnant les travaux du [Vatican](https://fr.wikipedia.org/wiki/Palais_du_Vatican) et de Saint Pierre à [Bramante](https://fr.wikipedia.org/wiki/Bramante), [Michel Ange](https://fr.wikipedia.org/wiki/Michel-Ange) et [Raphaël](https://fr.wikipedia.org/wiki/Rapha%C3%ABl_(peintre)), [Horace Vernet](https://fr.wikipedia.org/wiki/Horace_Vernet), 1827, [musée du Louvre](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre)[[13]](https://fr.wikipedia.org/wiki/Basilique_Saint-Pierre#cite_note-13).
 
