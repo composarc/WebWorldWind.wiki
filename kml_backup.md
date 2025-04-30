@@ -22,7 +22,7 @@ It looks like huge USB Key entered to Byggeost KEYHOLE (bild övan; själva usbn
 
 Elever visar till den Mästaren byggplan av det Grrandiosa Bygglöv. På schemman, vilken håller elev, syns Koloner: Monumentaliserad BRAILLE KOd FRAgmenter ... andra förmodlygen Vatten och GAS MÄSTARER håller i handen vatten / gas VentilNyckeln, på vilket var monument av det BioNyckeln, typ DNA, eller BioStröllningsNyckeln ...
 
-
+[ШикиРеДиАтРµ](https://fr.wikipedia.org/wiki/Basilique_Saint-Pierre)
 
 ![image](https://github.com/user-attachments/assets/25ad26eb-bded-4ad7-a793-2c230ef69573)
 
