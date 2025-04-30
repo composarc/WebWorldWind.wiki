@@ -12,6 +12,12 @@ https://developers.google.com/kml/documentation/kmlreference#gxaltitudeoffset
 
 ![KeyholeMarkuPlanguage](https://github.com/user-attachments/assets/7111dddd-dd3c-4bd8-b442-00378c893656)
 
+___
+
+Situation du [Circus Vaticanus](https://fr.wikipedia.org/wiki/Cirque_de_Caligula_et_de_N%C3%A9ron), par rapport à la basilique constantinienne et la basilique actuelle.
+
+![image](https://github.com/user-attachments/assets/3d5aa19d-1c1a-4be3-a611-141cd828ef70)
+
 
 20250429 13:30
 
