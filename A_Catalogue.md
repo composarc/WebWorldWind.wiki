@@ -86,3 +86,8 @@ https://composarc.github.io/WebWorldWind/examples/kml4.html
 
 ![image](https://github.com/user-attachments/assets/97cba541-82ad-46dd-9974-3ef1f32da1df)
 
+https://composarc.github.io/WebWorldWind/examples/kml5.html
+
+![image](https://github.com/user-attachments/assets/378d6995-ff68-4aec-a806-a9e5db7fcc25)
+
+
