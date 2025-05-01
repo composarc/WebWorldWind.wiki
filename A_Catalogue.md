@@ -91,3 +91,30 @@ https://composarc.github.io/WebWorldWind/examples/kml5.html
 ![image](https://github.com/user-attachments/assets/378d6995-ff68-4aec-a806-a9e5db7fcc25)
 
 
+
+
+___
+___
+
+# Performance
+
+https://composarc.github.io/WebWorldWind/performance/DeepPickingPerformance.html
+
+![image](https://github.com/user-attachments/assets/7febafa5-8ede-478e-9d4b-32c9fa2f8949)
+
+
+https://composarc.github.io/WebWorldWind/performance/ShapefilesComplex.html
+
+![image](https://github.com/user-attachments/assets/d9d60302-272d-4283-b5fd-4385e78b251e)
+
+https://composarc.github.io/WebWorldWind/performance/SurfaceShapesComplex.html
+
+![image](https://github.com/user-attachments/assets/d55abf27-c503-4597-ab8d-82fe5b86ac4e)
+
+https://composarc.github.io/WebWorldWind/performance/VeryManyPaths.html
+
+![image](https://github.com/user-attachments/assets/45dcd8b8-8b8f-41ca-bd50-f21490854e2b)
+
+https://composarc.github.io/WebWorldWind/performance/VeryManyPolygons.html
+
+![image](https://github.com/user-attachments/assets/c51282b2-0ab8-4308-86ef-8e4b08e6e9ff)
