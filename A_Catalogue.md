@@ -44,6 +44,15 @@ https://composarc.github.io/WebWorldWind/apps/Offline.html
 
 need standalone data, to show map offline: https://github.com/aibolem/WebWorldWind/releases/tag/v.0.12.0
 
+Aded Standalone data
+
+enjoy
+
+Composarc
+
+![image](https://github.com/user-attachments/assets/cda33c2c-278d-41aa-858f-ac0d5d8b345d)
+
+
 I get standalone data and uPploaded, so enjoy!
 
 Obs! I haven't aded it jet to repository, only aded to releases, but ...
