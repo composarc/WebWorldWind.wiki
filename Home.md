@@ -8,6 +8,40 @@ https://composarc.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_B
 
 https://composarc.github.io/WebWorldWind/07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
+7.11 <kml >
+7.11.1 Syntax 
+  
+page 43
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.1">
+<Document>
+ <Style id="randomLabelColor">
+ <LabelStyle>
+ <color>ff0000cc</color>
+ <colorMode>random</colorMode>
+ <scale>1.5</scale>
+ </LabelStyle>
+ </Style>
+ <Placemark>
+ <name>LabelStyle.kml</name>
+ <styleUrl>#randomLabelColor</styleUrl>
+ <Point>
+ <coordinates>-122.367375,37.829192,0</coordinates>
+ </Point>
+ </Placemark>
+</Document>
+</kml>
+
+```
+
+page 63 Altitude
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cbfd5ad7-712d-4f0e-8362-d52891371890" />
+
+
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://earth.google.com/kml/2.1">
