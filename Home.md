@@ -2,6 +2,48 @@
 
 dedikerad till mosan Composarc M.Oт.
 
+https://composarc.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
+
+<img width="602" height="652" alt="translated_image_ru" src="https://github.com/user-attachments/assets/b26103e0-9fd2-4404-8b21-9dbaf8f579fd" />
+
+https://composarc.github.io/WebWorldWind/07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.1">
+<Document>
+ <name>BalloonStyle.kml</name>
+ <open>1</open>
+ <Style id="exampleBalloonStyle">
+ <BalloonStyle>
+ <!-- a background color for the balloon -->
+ <bgColor>ffffffbb</bgColor>
+ <!-- styling of the balloon text -->
+ <text><![CDATA[
+ <b><font color="#CC0000" size="+3">$[name]</font></b>
+ <br/><br/>
+ <font face="Courier">$[description]</font>
+ <br/><br/>
+ Extra text that will appear in the description balloon
+ <br/><br/>
+ <!-- insert the to/from hyperlinks -->
+ $[geDirections]
+ ]]></text>
+ </BalloonStyle>
+ </Style>
+ <Placemark>
+ <name>BalloonStyle</name>
+ <description>An example of BalloonStyle</description>
+ <styleUrl>#exampleBalloonStyle</styleUrl>
+ <Point>
+ <coordinates>-122.370533,37.823842,0</coordinates>
+ </Point>
+ </Placemark>
+</Document>
+</kml> 
+
+```
+
 grundproject på https://github.com/aibolem/WebWorldWind/wiki
 
 ![image](https://github.com/user-attachments/assets/9c9af9c5-65b5-48eb-bd6b-067bca789931)
