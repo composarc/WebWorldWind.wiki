@@ -1,6 +1,6 @@
 [Welcome to the Composarc WebWorldWind wiki!](https://github.com/composarc/WebWorldWind/wiki/Home)
 
-dedikerad till mosan Composarc M.Oт.
+dedikerad till morsan Composarc M.Oт.
 
 https://composarc.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
