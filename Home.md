@@ -2,11 +2,11 @@
 
 dedikerad till morsan Composarc M.Oт.
 
-https://composarc.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
+https://barionleg.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
 <img width="602" height="652" alt="translated_image_ru" src="https://github.com/user-attachments/assets/b26103e0-9fd2-4404-8b21-9dbaf8f579fd" />
 
-https://composarc.github.io/WebWorldWind/07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
+https://barionleg.github.io/WebWorldWind/07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
 7.11 <kml >
 7.11.1 Syntax 
