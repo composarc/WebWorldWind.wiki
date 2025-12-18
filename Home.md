@@ -2,6 +2,12 @@
 
 dedikerad till morsan Composarc M.Oт.
 
+https://composarc.github.io/WebWorldWind/examples/index.html
+
+![image](https://github.com/user-attachments/assets/e3ad1764-a0b0-400d-b73d-60b833c3ad97)
+
+Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodbook [Composunarc](https://github.com/barionleg/Composunarc/wiki) = Georgien Composers & Architect Unions ©1932 ㅎ მÄÅf|ф|ЗИКАჼ on Physic Chemie d'wÅRdginal enad Pycckµü, Geoㅎrgien, Françise]
+
 https://barionleg.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
 <img width="602" height="652" alt="translated_image_ru" src="https://github.com/user-attachments/assets/b26103e0-9fd2-4404-8b21-9dbaf8f579fd" />
