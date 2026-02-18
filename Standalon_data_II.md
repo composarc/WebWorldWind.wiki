@@ -1,5 +1,10 @@
-# Standalon_data_II
+# [Standalon_data_II](https://github.com/composarc/WebWorldWind/wiki/Standalon_data_II)
 
+https://github.com/aibolem/WebWorldWind/releases
+
+https://github.com/aibolem/WebWorldWind/releases/tag/v.0.12.0
+
+<img width="1790" height="1041" alt="image" src="https://github.com/user-attachments/assets/6c50b526-7b04-4a71-b9f7-aedd3bbd63b0" />
 
 
 Aded Standalone data
