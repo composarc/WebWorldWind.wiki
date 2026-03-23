@@ -10,7 +10,7 @@ Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodb
 
 ___
 
-Lånad från mitt svärfars [Nikoloz Bardavelidze & Eugenia MØтOpcoBa github Айболет 🎶 МеЛоДиR](https://github.com/aibolem/chart-nuclide/wiki)
+Lånad från mitt (säger: Meri Øт) svärfars [Nikoloz Bardavelidze & Eugenia MØтOpcoBa github Айболет 🎶 МеЛоДиR](https://github.com/aibolem/chart-nuclide/wiki)
 
 Click on image to [see map](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,1007356m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D), but even more on my [(frau mutter) mothers github](https://github.com/composarc/WebWorldWind/wiki)
 
