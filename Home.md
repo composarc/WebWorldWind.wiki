@@ -8,6 +8,17 @@ https://composarc.github.io/WebWorldWind/examples/index.html
 
 Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodbook [Composunarc](https://github.com/barionleg/Composunarc/wiki) = Georgien Composers & Architect Unions ©1932 ㅎ მÄÅf|ф|ЗИКАჼ on Physic Chemie d'wÅRdginal enad Pycckµü, Geoㅎrgien, Françise]
 
+___
+
+Lånad från mitt svärfars [Nikoloz Bardavelidze & Eugenia MØтOpcoBa github Айболет 🎶 МеЛоДиR](https://github.com/aibolem/chart-nuclide/wiki)
+
+Click on image to [see map](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,1007356m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D), but even more on my [(frau mutter) mothers github](https://github.com/composarc/WebWorldWind/wiki)
+
+[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a30f3cf-74fe-4247-b196-483b26391cac" />
+](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,503678m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D)
+
+___
+
 https://barionleg.github.io/WebWorldWind/uR_07-039r1_KML_2.1_Reference__An_OGC_Best_Practice.pdf
 
 <img width="602" height="652" alt="translated_image_ru" src="https://github.com/user-attachments/assets/b26103e0-9fd2-4404-8b21-9dbaf8f579fd" />
