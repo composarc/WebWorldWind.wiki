@@ -6,6 +6,11 @@ https://composarc.github.io/WebWorldWind/examples/index.html
 
 ![image](https://github.com/user-attachments/assets/e3ad1764-a0b0-400d-b73d-60b833c3ad97)
 
+https://youtu.be/5W5XMALh7Mc
+
+[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d37d1332-0b14-468f-b6fb-d145d5b8f76b" />
+](https://youtu.be/5W5XMALh7Mc)
+
 Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodbook [Composunarc](https://github.com/barionleg/Composunarc/wiki) = Georgien Composers & Architect Unions ©1932 ㅎ მÄÅf|ф|ЗИКАჼ on Physic Chemie d'wÅRdginal enad Pycckµü, Geoㅎrgien, Françise]
 
 ___
