@@ -8,16 +8,16 @@ https://composarc.github.io/WebWorldWind/examples/index.html
 
 https://youtu.be/5W5XMALh7Mc
 
-[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d37d1332-0b14-468f-b6fb-d145d5b8f76b" />
+[<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/d37d1332-0b14-468f-b6fb-d145d5b8f76b" />
 ](https://youtu.be/5W5XMALh7Mc)
 
 https://youtu.be/SwlXN7RgMpA
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eede4cbe-c92a-4c08-9945-d2c211ab460d" />
+<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/eede4cbe-c92a-4c08-9945-d2c211ab460d" />
 
 https://youtu.be/CJhDHqYYbww
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/debdc7ce-dd3b-4f2c-a2a7-972e5d53d7f2" />
+<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/debdc7ce-dd3b-4f2c-a2a7-972e5d53d7f2" />
 
 
 Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodbook [Composunarc](https://github.com/barionleg/Composunarc/wiki) = Georgien Composers & Architect Unions ©1932 ㅎ მÄÅf|ф|ЗИКАჼ on Physic Chemie d'wÅRdginal enad Pycckµü, Geoㅎrgien, Françise]
