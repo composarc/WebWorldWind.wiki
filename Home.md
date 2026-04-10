@@ -17,7 +17,7 @@ https://youtu.be/SwlXN7RgMpA
 
 https://youtu.be/CJhDHqYYbww
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fffa92b9-6c66-4968-81b0-8e6ccdfa652c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/debdc7ce-dd3b-4f2c-a2a7-972e5d53d7f2" />
 
 
 Restavrated wwwind by i.bardavelid3e  [Aibolem barionleg ComPoSARC ©1932 ©kodbook [Composunarc](https://github.com/barionleg/Composunarc/wiki) = Georgien Composers & Architect Unions ©1932 ㅎ მÄÅf|ф|ЗИКАჼ on Physic Chemie d'wÅRdginal enad Pycckµü, Geoㅎrgien, Françise]
